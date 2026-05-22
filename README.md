@@ -1,6 +1,6 @@
 # Meu Projeto
 
-Bem-vindo ao meu primero projeto no GitHub!
+Bem-vindo ao meu primeiro projeto no GitHub!
 
 ## O que é isso?
 
