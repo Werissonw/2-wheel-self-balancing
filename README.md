@@ -1,6 +1,6 @@
-# Meu Projeto
+# 2 Wheel Self Balancing
 
-Bem-vindo ao meu primeiro projeto no GitHub!
+Bem-vindo ao projeto 2 Wheel Self Balancing!
 
 ## O que é isso?
 
